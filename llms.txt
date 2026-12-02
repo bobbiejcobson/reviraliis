@@ -1,0 +1,29 @@
+# Reviralis Claims Check
+
+> Independent claims check on Reviralis Complete, a wellness dietary supplement, separating verified facts from marketing; affiliate-supported and not the brand. Facts checked 2 December 2026.
+
+## Key facts
+- Verified: capsule format, one daily; 60 capsules shown on the bottle image.
+- Allergen statement: not found online.
+- The page claims 41 ingredients but lists 36 entries, with no amounts.
+- Condition-specific results on the sales page are user reports, not study findings.
+- No clinical trial of the finished product was located.
+- Label lines (per serving): Bacopa monnieri, N-acetyl L-tyrosine, phosphatidylserine, vitamin B5, magnesium, choline, DHA (omega-3); Cinnamon bark extract, vitamin B6, niacin (B3), riboflavin (B2), thiamine (B1), folate, biotin, vitamin E, copper, manganese, calcium, potassium; Licorice root extract (glycyrrhizin), olive leaf powder (oleuropein), green tea leaf extract (EGCG), grape seed extract, grapefruit seed extract, vitamin C, vitamin D, vitamin A, zinc, selenium; Chromium, DMAE bitartrate, inositol, glutamic acid, iron, molybdenum, boron, vanadyl sulfate, bilberry fruit extract
+- Prices per order page: Starter Package (2 Bottles) $79/bottle, total $158 (Small shipping fee ($9.95 per policy)), Ultimate Package (6 Bottles) $49/bottle, total $294 (Free US shipping; 3 ebooks), Advanced Package (3 Bottles) $69/bottle, total $207 (Free US shipping; 3 ebooks)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://reviraliis.vercel.app/): overview and product information
+- [Benefits](https://reviraliis.vercel.app/#benefits)
+- [How It Works](https://reviraliis.vercel.app/#how-it-works)
+- [Ingredients](https://reviraliis.vercel.app/#ingredients)
+- [Pricing](https://reviraliis.vercel.app/#pricing)
+- [FAQ](https://reviraliis.vercel.app/#faqs)
+- [Sources](https://reviraliis.vercel.app/#sources): educational resources
+- [Privacy Policy](https://reviraliis.vercel.app/privacy-policy/)
+- [Terms of Use](https://reviraliis.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://reviraliis.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://reviraliis.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://reviraliis.vercel.app/shipping-policy/)
+- [Refund Policy](https://reviraliis.vercel.app/refund-policy/)
